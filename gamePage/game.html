@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../style/style2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+        <div class="brand">
+            <span>
+                <i class="fa-solid fa-hands-asl-interpreting"></i>
+            </span>
+            <p>Memory Game</p>
+        </div>
+        <div class="btns">
+            <button class="btn" onclick="closeGamePage()">Quit Game</button>
+            <button class="btn" onclick="BackPage()">Back to Home</button>
+        </div>
+    </header>
+    <main>
+        <section class="gameData">
+            <section class="gameMoves gameStatus">
+                <h2>Moves</h2>
+                <p id="Moves">0</p>
+            </section>
+            <section class="gamePlayTime gameStatus">
+                <h2>Time</h2>
+                <p id="timer">00:00</p>
+            </section>
+            <section class="gamePairFound gameStatus">
+                <h2>Pairs Found</h2>
+                <p><span id="found">0</span> / 12</p>
+            </section>
+            <section class="gameProgress">
+                <div class="progressTrackContainer">
+                    <p>Completion</p>
+                    <p><span id="ProgressNumber">0</span>%</p>
+                </div>
+                <div class="progressBar"></div>
+            </section>
+        </section>
+        <section class="gameCardsContainer">
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 1 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 2 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 3 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 4 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 5 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 6 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 7 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 8 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 9 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 10 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 11 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 12 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 13 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 14 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 15 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 16 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 17 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 18 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 19 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 20 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 21 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 22 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 23 Image" onclick="findIndex(this)">
+            </div>
+            <div class="card">
+                <img class="imageContainer" src="../memory_Game/Moon-removebg-preview.png" alt="Game 24 Image" onclick="findIndex(this)">
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; Copyright 2026 @ ITI Giza Branch. all rights reserved</p>
+    </footer>
+    <script src="../script/script.js"></script>
+  </body>
+</html>
